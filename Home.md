@@ -1,6 +1,6 @@
 The challenge was to create a __board game__ for __two players__ using the __Prolog__ programming language, which would support three modes of use: _Human vs. Human_, _Human vs. Computer_, and _Computer vs. Computer_.
 
-The game chosen was Shiftago, a game in which the aim is to make a horizontal, vertical, or diagonal line along the board. It is only possible to add pieces to the board by its edges, and it is not possible to add pieces to already full lines. In the original game, it is possible to have up to 4 players in a match, so it was decided to implement the game modes with __up to 4 players__, but __only the first player is human__.
+The game chosen was Shiftago, a game in which the goal is to make a horizontal, vertical, or diagonal line along the board. It is only possible to add pieces to the board by its edges, and it is not possible to add pieces to already full lines. In the original game, it is possible to have up to 4 players in a match, so it was decided to implement the game modes with __up to 4 players__, but __only the first player is human__.
 
 This game has a square board format, so we used a square matrix representation for the board; in Prolog, a list of lists, in which all lists have the same length.
 
